@@ -279,6 +279,7 @@
   "subtitles.rfe_builtin.item.generic.launcher.fired": "Launcher fired",
   "subtitles.rfe_builtin.item.generic.launcher.rocket.reload": "Rocket inserted",
   "subtitles.rfe_builtin.item.generic.launcher.rocket.unload": "Rocket removed",
+  "subtitles.rfe_builtin.item.generic.machine_gun.magazine.draw": "Machine gun equipped",
   "subtitles.rfe_builtin.item.generic.machine_gun.magazine.reload": "Machine gun magazine reloaded",
   "subtitles.rfe_builtin.item.generic.machine_gun.magazine.unload": "Machine gun magazine unloaded",
   "subtitles.rfe_builtin.item.generic.machine_gun.magazine.wound": "Machine gun magazine wound up",
