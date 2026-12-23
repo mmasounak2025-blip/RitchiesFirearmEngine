@@ -72,6 +72,8 @@ public class RFEConfig {
         public final IntValue attachmentScreenBlockedSlotColor;
         public final IntValue attachmentScreenBlockingSlotColor;
         public final BooleanValue attachmentScreenBlockingSlotGradient;
+        public final IntValue workstationScreenValidSlotColor;
+        public final BooleanValue workstationScreenValidSlotGradient;
 
         Client(ModConfigSpec.Builder builder) {
             builder.comment("Ritchie's Firearm Engine client configuration settings")
@@ -156,6 +158,16 @@ public class RFEConfig {
                     .comment("Set to true to render blocking slot highlights on the attachment screen as a gradient, false as a solid color.")
                     .translation("ritchiesfirearmengine.configgui.attachmentScreenBlockingSlotGradient")
                     .define("attachmentScreenBlockingSlotGradient", true);
+
+            this.workstationScreenValidSlotColor = builder
+                    .comment("The base color of the crafting workstation screen valid slot gradient in ARGB.")
+                    .translation("ritchiesfirearmengine.configgui.workstationScreenValidSlotColor")
+                    .defineInRange("workstationScreenValidSlotColor", 0x7F_00FF00, Integer.MIN_VALUE, Integer.MAX_VALUE);
+
+            this.workstationScreenValidSlotGradient = builder
+                    .comment("Set to true to render the crafting workstation screen valid slot highlight as a gradient, false as a solid color.")
+                    .translation("ritchiesfirearmengine.configgui.workstationScreenValidSlotGradient")
+                    .define("workstationScreenValidSlotGradient", true);
 
             builder.pop();
         }

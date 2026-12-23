@@ -1,10 +1,13 @@
 package rbasamoyai.ritchiesfirearmengine.utils;
 
 import com.google.common.collect.ImmutableMap;
+import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.protocol.game.ClientboundExplodePacket;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.util.Mth;
 import net.minecraft.util.Tuple;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.crafting.Recipe;
@@ -126,6 +129,17 @@ public class RFEUtils {
         if (recipeHolder.isEmpty() || !recipeHolder.get().value().getType().equals(type))
             return Optional.empty();
         return Optional.of((RecipeHolder<T>) recipeHolder.get());
+    }
+
+    public static MutableComponent createTimeComponent(int timeInTicks, boolean instantInsteadOfZero) {
+        int timeInSeconds = Mth.ceil(timeInTicks / 20f);
+        if (instantInsteadOfZero && timeInSeconds <= 0)
+            return Component.translatable("gui.ritchiesfirearmengine.time.instant");
+        if (timeInSeconds < 60)
+            return Component.translatable("gui.ritchiesfirearmengine.time.seconds", timeInSeconds);
+        int minutes = timeInSeconds / 60;
+        int secondsPart = timeInSeconds % 60;
+        return Component.translatable("gui.ritchiesfirearmengine.time.minutes_seconds", minutes, secondsPart);
     }
 
 }

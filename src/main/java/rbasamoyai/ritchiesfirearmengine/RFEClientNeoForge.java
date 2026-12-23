@@ -1,5 +1,6 @@
 package rbasamoyai.ritchiesfirearmengine;
 
+import net.minecraft.client.RecipeBookCategories;
 import net.minecraft.client.particle.ParticleEngine;
 import net.minecraft.client.particle.ParticleProvider;
 import net.minecraft.core.particles.ParticleOptions;
@@ -13,6 +14,7 @@ import net.neoforged.neoforge.client.event.*;
 import net.neoforged.neoforge.client.gui.VanillaGuiLayers;
 import net.neoforged.neoforge.common.NeoForge;
 import rbasamoyai.ritchiesfirearmengine.foundation.api.content_creation.plugins.RFEClientPluginManager;
+import rbasamoyai.ritchiesfirearmengine.foundation.index.FoundationRecipeTypes;
 
 @Mod(value = RitchiesFirearmEngine.MOD_ID, dist = Dist.CLIENT)
 public class RFEClientNeoForge {
@@ -23,6 +25,7 @@ public class RFEClientNeoForge {
         modBus.addListener(RFEClientNeoForge::onRegisterKeyMappings);
         modBus.addListener(RFEClientNeoForge::onRegisterParticleProviders);
         modBus.addListener(RFEClientNeoForge::onModelRegistry);
+        modBus.addListener(RFEClientNeoForge::onRegisterRecipeBookCategories);
 
         IEventBus forgeBus = NeoForge.EVENT_BUS;
         forgeBus.addListener(RFEClientNeoForge::onMouseInput);
@@ -147,6 +150,10 @@ public class RFEClientNeoForge {
 
     private static void onCalculatePlayerTurn(final CalculatePlayerTurnEvent event) {
         RFEClient.onPlayerTurn((float) event.getMouseSensitivity(), event::setMouseSensitivity);
+    }
+
+    private static void onRegisterRecipeBookCategories(final RegisterRecipeBookCategoriesEvent event) {
+        FoundationRecipeTypes.iterateAllRecipeTypes(type -> event.registerRecipeCategoryFinder(type, rh -> RecipeBookCategories.CRAFTING_MISC));
     }
 
 }

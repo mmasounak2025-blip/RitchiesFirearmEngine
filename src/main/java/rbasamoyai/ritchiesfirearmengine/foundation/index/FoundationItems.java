@@ -7,6 +7,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.FirearmCatalogItem;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.RFEMultiblockItem;
 
 public class FoundationItems {
 
@@ -17,5 +18,8 @@ public class FoundationItems {
 
     public static final DeferredItem<BlockItem> RELOADING_STATION = ITEMS.register("reloading_station", () ->
             new BlockItem(FoundationBlocks.RELOADING_STATION.get(), new Item.Properties()));
+
+    public static final DeferredItem<RFEMultiblockItem> ASSEMBLY_WORKBENCH = ITEMS.register("assembly_workbench", () ->
+            new RFEMultiblockItem(FoundationBlocks.ASSEMBLY_WORKBENCH.get(), new Item.Properties()));
 
 }

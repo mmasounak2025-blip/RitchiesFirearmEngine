@@ -53,6 +53,7 @@ public class RitchiesFirearmEngine {
 
         FoundationBlocks.BLOCKS.register(modBus);
         FoundationItems.ITEMS.register(modBus);
+        FoundationBlockEntities.BLOCK_ENTITIES.register(modBus);
         FoundationMenus.MENU_TYPES.register(modBus);
         FoundationRecipeTypes.RECIPE_TYPES.register(modBus);
         FoundationRecipeSerializers.RECIPE_SERIALIZERS.register(modBus);

@@ -64,6 +64,8 @@ public class RFENetwork {
         addMessage(id++, ClientboundSyncItemAttachmentsPropertiesPacket.class, ClientboundSyncItemAttachmentsPropertiesPacket.STREAM_CODEC);
         addMessage(id++, ClientboundSyncItemAttachmentsMenuSlotsPacket.class, ClientboundSyncItemAttachmentsMenuSlotsPacket.STREAM_CODEC);
         addMessage(id++, ServerboundUpdateAttachmentOptionPacket.class, ServerboundUpdateAttachmentOptionPacket.STREAM_CODEC);
+        addMessage(id++, ServerboundSetWorkstationRecipePacket.class, ServerboundSetWorkstationRecipePacket.STREAM_CODEC);
+        addMessage(id++, ServerboundSetWorkstationRunningPacket.class, ServerboundSetWorkstationRunningPacket.STREAM_CODEC);
     }
 
     private static <MSG extends RFEPacket> void addMessage(int id, Class<MSG> clazz, StreamCodec<RegistryFriendlyByteBuf, MSG> streamCodec) {

@@ -1,4 +1,4 @@
-package rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting;
+package rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.recipe;
 
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
@@ -31,10 +31,11 @@ public abstract class AbstractWorkstationRecipe implements Recipe<WorkstationInp
 
     @Override
     public boolean matches(WorkstationInput input, Level level) {
-        if (input.size() != this.ingredients.size())
+        if (input.size() < this.ingredients.size())
             return false;
         for (int i = 0; i < this.ingredients.size(); ++i) {
-            if (!this.ingredients.get(i).test(input.getItem(i)))
+            ItemStack inputStack = input.getItem(i);
+            if (!this.ingredients.get(i).test(inputStack))
                 return false;
         }
         return true;
@@ -48,6 +49,17 @@ public abstract class AbstractWorkstationRecipe implements Recipe<WorkstationInp
 
     @Override public RecipeType<?> getType() { return this.type; }
 
+    @Override
+    public boolean isIncomplete() {
+        if (this.ingredients.isEmpty())
+            return true;
+        for (WorkstationIngredient ingredient : this.ingredients) {
+            if (ingredient.ingredient().hasNoItems())
+                return true;
+        }
+        return false;
+    }
+
     public List<WorkstationIngredient> getWorkstationIngredients() { return this.ingredients; }
     public ItemStack getResultItemRaw() { return this.result; }
     public int getCraftingTime() { return this.craftingTime; }
@@ -58,7 +70,7 @@ public abstract class AbstractWorkstationRecipe implements Recipe<WorkstationInp
 
         public SimpleSerializer(AbstractWorkstationRecipe.Factory<T> factory) {
             this.codec = RecordCodecBuilder.mapCodec(o -> o.group(
-                    WorkstationIngredient.CODEC.listOf(1, Integer.MAX_VALUE).fieldOf("ingredients").forGetter(T::getWorkstationIngredients),
+                    WorkstationIngredient.CODEC.listOf(1, 64).fieldOf("ingredients").forGetter(T::getWorkstationIngredients),
                     ItemStack.STRICT_CODEC.fieldOf("result").forGetter(T::getResultItemRaw),
                     ExtraCodecs.NON_NEGATIVE_INT.fieldOf("crafting_time").forGetter(T::getCraftingTime)
             ).apply(o, factory::create));

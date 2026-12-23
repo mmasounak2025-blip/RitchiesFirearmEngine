@@ -4,6 +4,7 @@
   "contents": [
     "ritchiesfirearmengine:firearm_catalog",
     "ritchiesfirearmengine:reloading_station",
+    "ritchiesfirearmengine:assembly_workbench",
     "rfe_builtin:ammo_packet",
     "rfe_builtin:rifle_cartridge",
     "rfe_builtin:tracer_rifle_cartridge",

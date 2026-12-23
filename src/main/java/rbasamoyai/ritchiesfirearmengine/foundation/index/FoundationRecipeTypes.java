@@ -6,18 +6,31 @@ import net.minecraft.world.item.crafting.RecipeType;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchRecipe;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.function.Consumer;
 
 public class FoundationRecipeTypes {
 
     public static final DeferredRegister<RecipeType<?>> RECIPE_TYPES = DeferredRegister.create(Registries.RECIPE_TYPE, RitchiesFirearmEngine.MOD_ID);
+    private static final List<DeferredHolder<RecipeType<?>, ?>> DEFERRED_HOLDERS = new ArrayList<>();
 
-
+    public static final DeferredHolder<RecipeType<?>, RecipeType<AssemblyWorkbenchRecipe>> ASSEMBLY_WORKBENCH = register("assembly_workbench");
 
     private static <T extends Recipe<?>> DeferredHolder<RecipeType<?>, RecipeType<T>> register(String id) {
         final String toString = RitchiesFirearmEngine.resource(id).toString();
-        return RECIPE_TYPES.register(id, () -> new RecipeType<>() {
+        DeferredHolder<RecipeType<?>, RecipeType<T>> holder = RECIPE_TYPES.register(id, () -> new RecipeType<>() {
             @Override public String toString() { return toString; }
         });
+        DEFERRED_HOLDERS.add(holder);
+        return holder;
+    }
+
+    public static void iterateAllRecipeTypes(Consumer<RecipeType<?>> cons) {
+        for (DeferredHolder<RecipeType<?>, ?> holder : DEFERRED_HOLDERS)
+            cons.accept(holder.get());
     }
 
 }

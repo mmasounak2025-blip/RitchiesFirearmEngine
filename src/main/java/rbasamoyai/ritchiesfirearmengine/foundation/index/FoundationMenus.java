@@ -13,6 +13,8 @@ import rbasamoyai.ritchiesfirearmengine.foundation.api.item_attachments.gui.RFEI
 import rbasamoyai.ritchiesfirearmengine.foundation.api.item_attachments.gui.RFEItemAttachmentsScreen;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.reloading.ReloadingStationMenu;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.reloading.ReloadingStationScreen;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.menu.GenericWorkstationMenu;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.menu.GenericWorkstationScreen;
 
 public class FoundationMenus {
 
@@ -24,12 +26,16 @@ public class FoundationMenus {
     public static final DeferredHolder<MenuType<?>, MenuType<ReloadingStationMenu>> RELOADING_STATION = MENU_TYPES.register("reloading_station",
             () -> IMenuTypeExtension.create(ReloadingStationMenu::client));
 
+    public static final DeferredHolder<MenuType<?>, MenuType<GenericWorkstationMenu>> GENERIC_WORKSTATION = MENU_TYPES.register("generic_workstation",
+            () -> IMenuTypeExtension.create(GenericWorkstationMenu::client));
+
     @EventBusSubscriber(modid = RitchiesFirearmEngine.MOD_ID)
     public static class Screens {
         @SubscribeEvent
         public static void onRegisterMenuScreens(final RegisterMenuScreensEvent evt) {
             evt.register(FIELD_ATTACHMENTS_MENU.get(), RFEItemAttachmentsScreen::new);
             evt.register(RELOADING_STATION.get(), ReloadingStationScreen::new);
+            evt.register(GENERIC_WORKSTATION.get(), GenericWorkstationScreen::new);
         }
     }
 

@@ -199,6 +199,13 @@ public class RFEItemUtils {
         return take && !bestStack.is(RFEItemTags.INFINITE_AMMO.tag) ? bestStack.split(1) : bestStack.copyWithCount(1);
     }
 
+    public static int countAddableItems(ItemStack destinationStack, ItemStack addedStack, int count) {
+        if (count <= 0 || !ItemStack.isSameItemSameComponents(destinationStack, addedStack) && !destinationStack.isEmpty())
+            return 0;
+        int destinationCapacity = destinationStack.getMaxStackSize() - destinationStack.getCount();
+        return Math.min(count, destinationCapacity);
+    }
+
     private RFEItemUtils() {}
 
 }

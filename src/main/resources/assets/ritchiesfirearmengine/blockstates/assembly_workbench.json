@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=east,left=true": {
+      "model": "ritchiesfirearmengine:block/assembly_workbench",
+      "y": 270
+    },
+    "facing=north,left=true": {
+      "model": "ritchiesfirearmengine:block/assembly_workbench",
+      "y": 180
+    },
+    "facing=south,left=true": {
+      "model": "ritchiesfirearmengine:block/assembly_workbench"
+    },
+    "facing=west,left=true": {
+      "model": "ritchiesfirearmengine:block/assembly_workbench",
+      "y": 90
+    },
+    "left=false": {
+      "model": "ritchiesfirearmengine:block/workbench_empty"
+    }
+  }
+}

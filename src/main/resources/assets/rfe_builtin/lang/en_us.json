@@ -267,6 +267,9 @@
   "itemGroup.rfe_builtin.base": "RFE Example Content",
   "itemGroup.rfe_builtin.filled_magazines": "RFE Filled Magazines",
   "itemGroup.rfe_builtin.weapons": "RFE Example Weapons",
+  "recipe.rfe_builtin.description.iron": "Iron",
+  "recipe.rfe_builtin.description.planks": "Planks",
+  "rfe_builtin.tooltip.used": "(Used)",
   "subtitles.rfe_builtin.item.generic.ammo_packet.unwrap": "Ammo packet unwrapped",
   "subtitles.rfe_builtin.item.generic.assault_rifle.shot": "Assault rifle shot",
   "subtitles.rfe_builtin.item.generic.battle_rifle.shot": "Rifle shot",
@@ -355,6 +358,5 @@
   "subtitles.rfe_builtin.item.generic.smg.shot": "Submachine gun shot",
   "subtitles.rfe_builtin.projectile.generic.crack": "Bullet cracks past",
   "subtitles.rfe_builtin.projectile.generic.whizz": "Bullet whizzes past",
-  "subtitles.rfe_builtin.projectile.generic.rocket.motor": "Rocket flies past",
-  "rfe_builtin.tooltip.used": "(Used)"
+  "subtitles.rfe_builtin.projectile.generic.rocket.motor": "Rocket flies past"
 }

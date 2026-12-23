@@ -1,4 +1,4 @@
-package rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting;
+package rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.recipe;
 
 import net.minecraft.core.NonNullList;
 import net.minecraft.world.item.ItemStack;
