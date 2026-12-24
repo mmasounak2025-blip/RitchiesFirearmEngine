@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": { "tag": "c:buckets/water" },
+    "G": { "tag": "c:gunpowders" },
+    "i": { "tag": "c:ingots/iron" },
+    "I": { "tag": "c:storage_blocks/iron" },
+    "L": { "item": "minecraft:lever" },
+    "M": { "item": "minecraft:piston" },
+    "R": { "tag": "c:dusts/redstone" }
+  },
+  "pattern": [
+    "LBR",
+    "iMi",
+    "GIG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ritchiesfirearmengine:press"
+  }
+}

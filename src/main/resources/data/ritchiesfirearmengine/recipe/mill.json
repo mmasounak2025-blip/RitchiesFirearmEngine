@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": { "tag": "c:ingots/copper" },
+    "G": { "tag": "c:gunpowders" },
+    "i": { "tag": "c:ingots/iron" },
+    "I": { "tag": "c:storage_blocks/iron" },
+    "L": { "item": "minecraft:lever" },
+    "R": { "tag": "c:dusts/redstone" }
+  },
+  "pattern": [
+    "Lic",
+    "RiR",
+    "GIG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ritchiesfirearmengine:mill"
+  }
+}

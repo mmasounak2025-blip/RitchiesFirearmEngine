@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": { "tag": "c:player_workstations/crafting_tables" },
+    "P": { "item": "minecraft:paper" },
+    "G": { "tag": "c:gunpowders" }
+  },
+  "pattern": [
+    "G",
+    "P",
+    "C"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ritchiesfirearmengine:assembly_workbench"
+  }
+}

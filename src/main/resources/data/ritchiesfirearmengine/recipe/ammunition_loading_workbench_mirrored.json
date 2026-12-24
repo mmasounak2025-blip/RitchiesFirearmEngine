@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": { "tag": "c:gunpowders" },
+    "I": { "tag": "c:ingots/iron" },
+    "L": { "item": "minecraft:lever" },
+    "M": { "item": "minecraft:piston" },
+    "P": { "tag": "minecraft:planks" }
+  },
+  "pattern": [
+    "IML",
+    " G ",
+    "PPP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "ritchiesfirearmengine:ammunition_loading_workbench"
+  }
+}
