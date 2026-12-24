@@ -8,6 +8,7 @@ import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.ammunition_loading_workbench.AmmunitionLoadingWorkbenchBlockEntity;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchBlockEntity;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheBlockEntity;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.mill.MillBlockEntity;
 
 public class FoundationBlockEntities {
 
@@ -21,5 +22,8 @@ public class FoundationBlockEntities {
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<LatheBlockEntity>> LATHE =
             BLOCK_ENTITIES.register("lathe", () -> BlockEntityType.Builder.of(LatheBlockEntity::new, FoundationBlocks.LATHE.get()).build(null));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<MillBlockEntity>> MILL =
+            BLOCK_ENTITIES.register("mill", () -> BlockEntityType.Builder.of(MillBlockEntity::new, FoundationBlocks.MILL.get()).build(null));
 
 }

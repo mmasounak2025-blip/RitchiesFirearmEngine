@@ -11,6 +11,7 @@ import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.reloading.Re
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.ammunition_loading_workbench.AmmunitionLoadingWorkbenchBlock;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchBlock;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheBlock;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.mill.MillBlock;
 
 public class FoundationBlocks {
 
@@ -27,5 +28,8 @@ public class FoundationBlocks {
 
     public static final DeferredBlock<LatheBlock> LATHE = BLOCKS.register("lathe", () ->
             new LatheBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE).strength(2.5F).sound(SoundType.METAL)));
+
+    public static final DeferredBlock<MillBlock> MILL = BLOCKS.register("mill", () ->
+            new MillBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE).strength(5.0F, 6.0F).sound(SoundType.METAL)));
 
 }

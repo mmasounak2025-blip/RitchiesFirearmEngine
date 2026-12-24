@@ -28,4 +28,7 @@ public class FoundationItems {
     public static final DeferredItem<RFEMultiblockItem> LATHE = ITEMS.register("lathe", () ->
             new RFEMultiblockItem(FoundationBlocks.LATHE.get(), new Item.Properties()));
 
+    public static final DeferredItem<RFEMultiblockItem> MILL = ITEMS.register("mill", () ->
+            new RFEMultiblockItem(FoundationBlocks.MILL.get(), new Item.Properties()));
+
 }

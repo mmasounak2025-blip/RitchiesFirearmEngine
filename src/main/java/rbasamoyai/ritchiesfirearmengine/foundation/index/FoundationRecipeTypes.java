@@ -9,6 +9,7 @@ import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.ammunition_loading_workbench.AmmunitionLoadingWorkbenchRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheRecipe;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.mill.MillRecipe;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -22,6 +23,7 @@ public class FoundationRecipeTypes {
     public static final DeferredHolder<RecipeType<?>, RecipeType<AmmunitionLoadingWorkbenchRecipe>> AMMUNITION_LOADING_WORKBENCH = register("ammunition_loading_workbench");
     public static final DeferredHolder<RecipeType<?>, RecipeType<AssemblyWorkbenchRecipe>> ASSEMBLY_WORKBENCH = register("assembly_workbench");
     public static final DeferredHolder<RecipeType<?>, RecipeType<LatheRecipe>> LATHE = register("lathe");
+    public static final DeferredHolder<RecipeType<?>, RecipeType<MillRecipe>> MILL = register("mill");
 
     private static <T extends Recipe<?>> DeferredHolder<RecipeType<?>, RecipeType<T>> register(String id) {
         final String toString = RitchiesFirearmEngine.resource(id).toString();
