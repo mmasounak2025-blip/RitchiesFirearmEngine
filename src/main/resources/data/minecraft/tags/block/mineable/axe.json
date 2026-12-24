@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ritchiesfirearmengine:ammunition_loading_workbench",
+    "ritchiesfirearmengine:assembly_workbench",
+    "ritchiesfirearmengine:lathe",
+    "ritchiesfirearmengine:mill",
+    "ritchiesfirearmengine:reloading_station"
+  ]
+}
