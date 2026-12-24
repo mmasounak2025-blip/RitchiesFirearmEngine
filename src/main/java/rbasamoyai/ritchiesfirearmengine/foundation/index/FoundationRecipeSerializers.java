@@ -10,6 +10,7 @@ import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.bandsaw.BandsawRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.mill.MillRecipe;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.press.PressRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.recipe.AbstractWorkstationRecipe;
 
 public class FoundationRecipeSerializers {
@@ -30,6 +31,9 @@ public class FoundationRecipeSerializers {
 
     public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<MillRecipe>> MILL =
             simpleWorkstation("mill", MillRecipe::new);
+
+    public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<PressRecipe>> PRESS =
+            simpleWorkstation("press", PressRecipe::new);
 
     private static <T extends AbstractWorkstationRecipe> DeferredHolder<RecipeSerializer<?>, RecipeSerializer<T>> simpleWorkstation(String id, AbstractWorkstationRecipe.Factory<T> factory) {
         return RECIPE_SERIALIZERS.register(id, () -> new AbstractWorkstationRecipe.SimpleSerializer<>(factory));

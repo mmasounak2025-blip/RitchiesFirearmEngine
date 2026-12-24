@@ -13,6 +13,7 @@ public class FoundationBlockRenderTypes {
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.BANDSAW.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.LATHE.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.MILL.get(), RenderType.cutoutMipped());
+        ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.PRESS.get(), RenderType.cutoutMipped());
     }
 
 }

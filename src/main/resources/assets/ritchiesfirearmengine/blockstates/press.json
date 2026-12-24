@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=east,bottom=true": {
+      "model": "ritchiesfirearmengine:block/press",
+      "y": 270
+    },
+    "facing=north,bottom=true": {
+      "model": "ritchiesfirearmengine:block/press",
+      "y": 180
+    },
+    "facing=south,bottom=true": {
+      "model": "ritchiesfirearmengine:block/press"
+    },
+    "facing=west,bottom=true": {
+      "model": "ritchiesfirearmengine:block/press",
+      "y": 90
+    },
+    "bottom=false": {
+      "model": "ritchiesfirearmengine:block/press_empty"
+    }
+  }
+}
