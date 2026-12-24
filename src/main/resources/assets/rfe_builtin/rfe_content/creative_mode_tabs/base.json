@@ -4,6 +4,7 @@
   "contents": [
     "ritchiesfirearmengine:firearm_catalog",
     "ritchiesfirearmengine:reloading_station",
+    "ritchiesfirearmengine:ammunition_loading_workbench",
     "ritchiesfirearmengine:assembly_workbench",
     "ritchiesfirearmengine:lathe",
     "rfe_builtin:ammo_packet",

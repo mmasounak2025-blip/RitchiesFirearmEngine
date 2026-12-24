@@ -6,6 +6,7 @@ import net.minecraft.world.item.crafting.RecipeType;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.ammunition_loading_workbench.AmmunitionLoadingWorkbenchRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheRecipe;
 
@@ -18,6 +19,7 @@ public class FoundationRecipeTypes {
     public static final DeferredRegister<RecipeType<?>> RECIPE_TYPES = DeferredRegister.create(Registries.RECIPE_TYPE, RitchiesFirearmEngine.MOD_ID);
     private static final List<DeferredHolder<RecipeType<?>, ?>> DEFERRED_HOLDERS = new ArrayList<>();
 
+    public static final DeferredHolder<RecipeType<?>, RecipeType<AmmunitionLoadingWorkbenchRecipe>> AMMUNITION_LOADING_WORKBENCH = register("ammunition_loading_workbench");
     public static final DeferredHolder<RecipeType<?>, RecipeType<AssemblyWorkbenchRecipe>> ASSEMBLY_WORKBENCH = register("assembly_workbench");
     public static final DeferredHolder<RecipeType<?>, RecipeType<LatheRecipe>> LATHE = register("lathe");
 

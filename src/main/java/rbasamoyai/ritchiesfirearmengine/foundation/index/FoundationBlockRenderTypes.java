@@ -8,6 +8,7 @@ public class FoundationBlockRenderTypes {
     @SuppressWarnings("deprecation")
     public static void registerRenderTypes() {
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.RELOADING_STATION.get(), RenderType.cutoutMipped());
+        ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.AMMUNITION_LOADING_WORKBENCH.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.ASSEMBLY_WORKBENCH.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.LATHE.get(), RenderType.cutoutMipped());
     }

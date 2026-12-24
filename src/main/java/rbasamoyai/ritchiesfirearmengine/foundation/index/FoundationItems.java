@@ -19,6 +19,9 @@ public class FoundationItems {
     public static final DeferredItem<BlockItem> RELOADING_STATION = ITEMS.register("reloading_station", () ->
             new BlockItem(FoundationBlocks.RELOADING_STATION.get(), new Item.Properties()));
 
+    public static final DeferredItem<RFEMultiblockItem> AMMUNITION_LOADING_WORKBENCH = ITEMS.register("ammunition_loading_workbench", () ->
+            new RFEMultiblockItem(FoundationBlocks.AMMUNITION_LOADING_WORKBENCH.get(), new Item.Properties()));
+
     public static final DeferredItem<RFEMultiblockItem> ASSEMBLY_WORKBENCH = ITEMS.register("assembly_workbench", () ->
             new RFEMultiblockItem(FoundationBlocks.ASSEMBLY_WORKBENCH.get(), new Item.Properties()));
 
