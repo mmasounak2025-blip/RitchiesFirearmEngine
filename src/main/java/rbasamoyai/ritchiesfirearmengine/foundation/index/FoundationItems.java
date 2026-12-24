@@ -25,6 +25,9 @@ public class FoundationItems {
     public static final DeferredItem<RFEMultiblockItem> ASSEMBLY_WORKBENCH = ITEMS.register("assembly_workbench", () ->
             new RFEMultiblockItem(FoundationBlocks.ASSEMBLY_WORKBENCH.get(), new Item.Properties()));
 
+    public static final DeferredItem<RFEMultiblockItem> BANDSAW = ITEMS.register("bandsaw", () ->
+            new RFEMultiblockItem(FoundationBlocks.BANDSAW.get(), new Item.Properties()));
+
     public static final DeferredItem<RFEMultiblockItem> LATHE = ITEMS.register("lathe", () ->
             new RFEMultiblockItem(FoundationBlocks.LATHE.get(), new Item.Properties()));
 

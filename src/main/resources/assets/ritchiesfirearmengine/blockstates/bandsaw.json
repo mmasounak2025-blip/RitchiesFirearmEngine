@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "facing=east,bottom=true": {
+      "model": "ritchiesfirearmengine:block/bandsaw",
+      "y": 270
+    },
+    "facing=north,bottom=true": {
+      "model": "ritchiesfirearmengine:block/bandsaw",
+      "y": 180
+    },
+    "facing=south,bottom=true": {
+      "model": "ritchiesfirearmengine:block/bandsaw"
+    },
+    "facing=west,bottom=true": {
+      "model": "ritchiesfirearmengine:block/bandsaw",
+      "y": 90
+    },
+    "bottom=false": {
+      "model": "ritchiesfirearmengine:block/bandsaw_empty"
+    }
+  }
+}

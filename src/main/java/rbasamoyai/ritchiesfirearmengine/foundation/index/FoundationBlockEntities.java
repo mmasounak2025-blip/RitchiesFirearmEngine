@@ -7,6 +7,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.ammunition_loading_workbench.AmmunitionLoadingWorkbenchBlockEntity;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchBlockEntity;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.bandsaw.BandsawBlockEntity;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheBlockEntity;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.mill.MillBlockEntity;
 
@@ -19,6 +20,9 @@ public class FoundationBlockEntities {
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<AssemblyWorkbenchBlockEntity>> ASSEMBLY_WORKBENCH =
             BLOCK_ENTITIES.register("assembly_workbench", () -> BlockEntityType.Builder.of(AssemblyWorkbenchBlockEntity::new, FoundationBlocks.ASSEMBLY_WORKBENCH.get()).build(null));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<BandsawBlockEntity>> BANDSAW =
+            BLOCK_ENTITIES.register("bandsaw", () -> BlockEntityType.Builder.of(BandsawBlockEntity::new, FoundationBlocks.BANDSAW.get()).build(null));
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<LatheBlockEntity>> LATHE =
             BLOCK_ENTITIES.register("lathe", () -> BlockEntityType.Builder.of(LatheBlockEntity::new, FoundationBlocks.LATHE.get()).build(null));

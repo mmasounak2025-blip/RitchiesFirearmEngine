@@ -10,6 +10,7 @@ public class FoundationBlockRenderTypes {
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.RELOADING_STATION.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.AMMUNITION_LOADING_WORKBENCH.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.ASSEMBLY_WORKBENCH.get(), RenderType.cutoutMipped());
+        ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.BANDSAW.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.LATHE.get(), RenderType.cutoutMipped());
         ItemBlockRenderTypes.setRenderLayer(FoundationBlocks.MILL.get(), RenderType.cutoutMipped());
     }

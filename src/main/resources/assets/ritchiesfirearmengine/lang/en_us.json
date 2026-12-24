@@ -1,11 +1,13 @@
 {
   "block.ritchiesfirearmengine.ammunition_loading_workbench": "Ammunition Loading Workbench",
   "block.ritchiesfirearmengine.assembly_workbench": "Assembly Workbench",
+  "block.ritchiesfirearmengine.bandsaw": "Bandsaw",
   "block.ritchiesfirearmengine.lathe": "Lathe",
   "block.ritchiesfirearmengine.mill": "Mill",
   "block.ritchiesfirearmengine.reloading_station": "Reloading Station",
   "container.ritchiesfirearmengine.ammunition_loading_workbench": "Ammunition Loading Workbench",
   "container.ritchiesfirearmengine.assembly_workbench": "Assembly Workbench",
+  "container.ritchiesfirearmengine.bandsaw": "Bandsaw",
   "container.ritchiesfirearmengine.lathe": "Lathe",
   "container.ritchiesfirearmengine.mill": "Mill",
   "container.ritchiesfirearmengine.reloading_station": "Reloading Station",
