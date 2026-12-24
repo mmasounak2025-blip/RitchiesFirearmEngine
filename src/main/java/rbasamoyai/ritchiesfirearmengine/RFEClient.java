@@ -59,6 +59,7 @@ import rbasamoyai.ritchiesfirearmengine.foundation.api.recoil.RFERecoilManager;
 import rbasamoyai.ritchiesfirearmengine.foundation.api.spread.RFESpreadManager;
 import rbasamoyai.ritchiesfirearmengine.foundation.compat.iris.IrisCompat;
 import rbasamoyai.ritchiesfirearmengine.foundation.config.RFEConfig;
+import rbasamoyai.ritchiesfirearmengine.foundation.index.FoundationBlockRenderTypes;
 import rbasamoyai.ritchiesfirearmengine.mixin.client.AbstractContainerScreenAccessor;
 import rbasamoyai.ritchiesfirearmengine.mixin.client.MinecraftAccessor;
 import rbasamoyai.ritchiesfirearmengine.network.*;
@@ -164,6 +165,7 @@ public class RFEClient {
         ItemProperties.registerGeneric(RitchiesFirearmEngine.resource("is_deployed"), (itemStack, level, entity, seed) -> {
             return itemStack.getOrDefault(BuiltInRFEPlugin.RFEDataComponents.DEPLOYED_SETTING, false) ? 1 : 0;
         });
+        FoundationBlockRenderTypes.registerRenderTypes();
     }
 
     public static void onRegisterParticleProviders(ParticleRegistry registry) {

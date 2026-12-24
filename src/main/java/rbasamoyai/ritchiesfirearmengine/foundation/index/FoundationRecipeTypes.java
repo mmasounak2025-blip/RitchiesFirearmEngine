@@ -7,6 +7,7 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchRecipe;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheRecipe;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -18,6 +19,7 @@ public class FoundationRecipeTypes {
     private static final List<DeferredHolder<RecipeType<?>, ?>> DEFERRED_HOLDERS = new ArrayList<>();
 
     public static final DeferredHolder<RecipeType<?>, RecipeType<AssemblyWorkbenchRecipe>> ASSEMBLY_WORKBENCH = register("assembly_workbench");
+    public static final DeferredHolder<RecipeType<?>, RecipeType<LatheRecipe>> LATHE = register("lathe");
 
     private static <T extends Recipe<?>> DeferredHolder<RecipeType<?>, RecipeType<T>> register(String id) {
         final String toString = RitchiesFirearmEngine.resource(id).toString();

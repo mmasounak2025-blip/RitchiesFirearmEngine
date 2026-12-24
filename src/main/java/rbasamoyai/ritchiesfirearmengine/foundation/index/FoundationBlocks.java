@@ -9,6 +9,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.reloading.ReloadingStationBlock;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchBlock;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheBlock;
 
 public class FoundationBlocks {
 
@@ -19,5 +20,8 @@ public class FoundationBlocks {
 
     public static final DeferredBlock<AssemblyWorkbenchBlock> ASSEMBLY_WORKBENCH = BLOCKS.register("assembly_workbench", () ->
             new AssemblyWorkbenchBlock(BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).strength(2.5F).sound(SoundType.WOOD).ignitedByLava()));
+
+    public static final DeferredBlock<LatheBlock> LATHE = BLOCKS.register("lathe", () ->
+            new LatheBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE).strength(2.5F).sound(SoundType.METAL)));
 
 }

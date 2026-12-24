@@ -1,7 +1,9 @@
 {
   "block.ritchiesfirearmengine.assembly_workbench": "Assembly Workbench",
+  "block.ritchiesfirearmengine.lathe": "Lathe",
   "block.ritchiesfirearmengine.reloading_station": "Reloading Station",
   "container.ritchiesfirearmengine.assembly_workbench": "Assembly Workbench",
+  "container.ritchiesfirearmengine.lathe": "Lathe",
   "container.ritchiesfirearmengine.reloading_station": "Reloading Station",
   "container.ritchiesfirearmengine.reloading_station.slot.ammunition": "Ammunition",
   "container.ritchiesfirearmengine.reloading_station.slot.magazine": "Magazine",

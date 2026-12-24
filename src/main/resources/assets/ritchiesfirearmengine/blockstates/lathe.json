@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=east,part=bottom_left": {
+      "model": "ritchiesfirearmengine:block/lathe",
+      "y": 270
+    },
+    "facing=north,part=bottom_left": {
+      "model": "ritchiesfirearmengine:block/lathe",
+      "y": 180
+    },
+    "facing=south,part=bottom_left": {
+      "model": "ritchiesfirearmengine:block/lathe"
+    },
+    "facing=west,part=bottom_left": {
+      "model": "ritchiesfirearmengine:block/lathe",
+      "y": 90
+    },
+    "part=bottom_right": {
+      "model": "ritchiesfirearmengine:block/workbench_empty"
+    },
+    "part=top_left": {
+      "model": "ritchiesfirearmengine:block/lathe_empty"
+    },
+    "part=top_right": {
+      "model": "ritchiesfirearmengine:block/lathe_empty"
+    }
+  }
+}

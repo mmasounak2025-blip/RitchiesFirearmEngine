@@ -6,6 +6,7 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import rbasamoyai.ritchiesfirearmengine.RitchiesFirearmEngine;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.assembly_workbench.AssemblyWorkbenchRecipe;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.recipe.AbstractWorkstationRecipe;
 
 public class FoundationRecipeSerializers {
@@ -14,6 +15,9 @@ public class FoundationRecipeSerializers {
 
     public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<AssemblyWorkbenchRecipe>> ASSEMBLY_WORKBENCH =
             simpleWorkstation("assembly_workbench", AssemblyWorkbenchRecipe::new);
+
+    public static final DeferredHolder<RecipeSerializer<?>, RecipeSerializer<LatheRecipe>> LATHE =
+            simpleWorkstation("lathe", LatheRecipe::new);
 
     private static <T extends AbstractWorkstationRecipe> DeferredHolder<RecipeSerializer<?>, RecipeSerializer<T>> simpleWorkstation(String id, AbstractWorkstationRecipe.Factory<T> factory) {
         return RECIPE_SERIALIZERS.register(id, () -> new AbstractWorkstationRecipe.SimpleSerializer<>(factory));
