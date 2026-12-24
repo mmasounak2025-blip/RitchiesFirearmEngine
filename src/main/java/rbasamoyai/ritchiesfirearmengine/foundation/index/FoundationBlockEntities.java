@@ -10,6 +10,7 @@ import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.bandsaw.BandsawBlockEntity;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheBlockEntity;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.mill.MillBlockEntity;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.power_hammer.PowerHammerBlockEntity;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.press.PressBlockEntity;
 
 public class FoundationBlockEntities {
@@ -30,6 +31,9 @@ public class FoundationBlockEntities {
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<MillBlockEntity>> MILL =
             BLOCK_ENTITIES.register("mill", () -> BlockEntityType.Builder.of(MillBlockEntity::new, FoundationBlocks.MILL.get()).build(null));
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PowerHammerBlockEntity>> POWER_HAMMER =
+            BLOCK_ENTITIES.register("power_hammer", () -> BlockEntityType.Builder.of(PowerHammerBlockEntity::new, FoundationBlocks.POWER_HAMMER.get()).build(null));
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PressBlockEntity>> PRESS =
             BLOCK_ENTITIES.register("press", () -> BlockEntityType.Builder.of(PressBlockEntity::new, FoundationBlocks.PRESS.get()).build(null));

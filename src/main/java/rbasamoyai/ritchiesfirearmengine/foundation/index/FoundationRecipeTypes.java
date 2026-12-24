@@ -11,6 +11,7 @@ import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.bandsaw.BandsawRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.lathe.LatheRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.mill.MillRecipe;
+import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.power_hammer.PowerHammerRecipe;
 import rbasamoyai.ritchiesfirearmengine.foundation.content.crafting.workstation_crafting.blocks.press.PressRecipe;
 
 import java.util.ArrayList;
@@ -27,6 +28,7 @@ public class FoundationRecipeTypes {
     public static final DeferredHolder<RecipeType<?>, RecipeType<BandsawRecipe>> BANDSAW = register("bandsaw");
     public static final DeferredHolder<RecipeType<?>, RecipeType<LatheRecipe>> LATHE = register("lathe");
     public static final DeferredHolder<RecipeType<?>, RecipeType<MillRecipe>> MILL = register("mill");
+    public static final DeferredHolder<RecipeType<?>, RecipeType<PowerHammerRecipe>> POWER_HAMMER = register("power_hammer");
     public static final DeferredHolder<RecipeType<?>, RecipeType<PressRecipe>> PRESS = register("press");
 
     private static <T extends Recipe<?>> DeferredHolder<RecipeType<?>, RecipeType<T>> register(String id) {

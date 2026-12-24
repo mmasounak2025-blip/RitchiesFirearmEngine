@@ -34,6 +34,9 @@ public class FoundationItems {
     public static final DeferredItem<RFEMultiblockItem> MILL = ITEMS.register("mill", () ->
             new RFEMultiblockItem(FoundationBlocks.MILL.get(), new Item.Properties()));
 
+    public static final DeferredItem<RFEMultiblockItem> POWER_HAMMER = ITEMS.register("power_hammer", () ->
+            new RFEMultiblockItem(FoundationBlocks.POWER_HAMMER.get(), new Item.Properties()));
+
     public static final DeferredItem<RFEMultiblockItem> PRESS = ITEMS.register("press", () ->
             new RFEMultiblockItem(FoundationBlocks.PRESS.get(), new Item.Properties()));
 
