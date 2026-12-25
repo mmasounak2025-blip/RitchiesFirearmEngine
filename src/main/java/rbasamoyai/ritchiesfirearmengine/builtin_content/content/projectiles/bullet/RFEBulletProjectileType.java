@@ -234,20 +234,31 @@ public class RFEBulletProjectileType implements RFEProjectileType {
         AABB baseBox = this.getAABB(level, instance);
         double baseDistance = instance.distanceTravelled();
 
-        for (int i = 0; i < iterations; ++i) {
+                for (int i = 0; i < iterations; ++i) {
             double hitboxInflation = this.getHitboxInflation(level, instance, baseDistance);
             double suppressionInflation = hitboxInflation + 3;
-            baseDistance += 8;
 
             Vec3 nextDiff = i == iterations - 1 ? remDiff : wholeDiff;
+            double stepLength = nextDiff.length();
+            if (baseDistance < 5.0d && baseDistance + stepLength > 5.0d) {
+                double distToFive = 5.0d - baseDistance;
+                nextDiff = nextDiff.normalize().scale(distToFive);
+                remDiff = diff.subtract(totalDiff).subtract(nextDiff);
+                iterations = i + 2;
+                stepLength = distToFive;
+            }
+            boolean ignoreBlocks = (baseDistance + stepLength * 0.5d) < 5.0d;
+            baseDistance += stepLength;
+
             AABB searchBox = baseBox.move(totalDiff).expandTowards(nextDiff).inflate(1.0d);
             Vec3 nextRoot = rootPos.add(nextDiff);
             Vec3 endPos = nextRoot;
 
             RFEProjectileCollisionContext context = new RFEProjectileCollisionContext(this, instance, level.random);
-            HitResult hitResult = level.clip(new ClipContext(rootPos, endPos, ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, context));
-            if (hitResult.getType() != HitResult.Type.MISS)
+            HitResult hitResult = ignoreBlocks ? null : level.clip(new ClipContext(rootPos, endPos, ClipContext.Block.COLLIDER, ClipContext.Fluid.NONE, context));
+            if (hitResult != null && hitResult.getType() != HitResult.Type.MISS)
                 endPos = RFECompatHandlers.transformPosition(level, hitResult.getLocation());
+
 
             Set<Entity> hitEntities = new HashSet<>();
             while (!instance.isRemoved()) {
