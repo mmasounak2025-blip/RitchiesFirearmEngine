@@ -6,11 +6,17 @@
   "replace_entity_penetration": false,
   "entity_penetration": [],
   "default_block_penetration": {
-    "chance": 0,
-    "damage_to_projectile": 1
+    "chance": 1,
+    "damage_to_projectile": 0
   },
-  "replace_block_penetration": false,
-  "block_penetration": [],
+  "replace_block_penetration": true,
+  "block_penetration": [
+    {
+      "block": "minecraft:bedrock",
+      "chance": 0,
+      "damage_to_projectile": 1
+    }
+  ],
   "default_block_breaking": {
     "chance": 0.5,
     "damage_to_projectile": 0.2
